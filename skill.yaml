@@ -1,0 +1,5 @@
+name: uix-unslopper
+title: UI/X Unslopper
+description: Kills generic AI interface slop and ships interfaces that could only belong to one product, with a runnable auditor that must pass before delivery.
+category: Design
+include_in_prompt: true
